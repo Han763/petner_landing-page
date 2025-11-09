@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PETNER Landing Page</title>
+    <style>
+        body {
+            background-color: #f8eeda;
+            margin: 0;
+            padding: 0;
+            position: relative;
+            overflow: hidden; /* 避免设计页超出屏幕 */
+        }
+        .page-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            z-index: 0;
+        }
+        .video-wrapper {
+            position: absolute;
+            top: 782.5px; /* 匹配Y轴参数 */
+            left: 786px;  /* 匹配X轴参数 */
+            width: 279px; /* 匹配宽度参数 */
+            height: 496px;/* 匹配高度参数 */
+            z-index: 1;
+        }
+        .video-wrapper video {
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+    < img src="petner_landing.jpg" class="page-bg" alt="PETNER Design">
+    <div class="video-wrapper">
+        <video controls autoplay muted loop>
+            <source src="petner_video.mp4" type="video/mp4">
+        </video>
+    </div>
+</body>
+</html>
